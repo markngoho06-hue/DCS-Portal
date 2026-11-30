@@ -180,9 +180,18 @@ Anyone who clones the repository copies `config/config.example.php` to `config/c
 
 Add images to `docs/screenshots/` and they will show here:
 
-| Student login |
+| Student login | Student dashboard |
 |---|---|
-| ![Login](dcsportal.infinityfreeapp.com) | 
+| ![Login](docs/screenshots/login.png) | ![Dashboard](docs/screenshots/student-dashboard.png) |
+
+| Grade history | Report of Grades (print) |
+|---|---|
+| ![History](docs/screenshots/grade-history.png) | ![Print](docs/screenshots/report-of-grades.png) |
+
+| Admin dashboard | Grade encoding |
+|---|---|
+| ![Admin](docs/screenshots/admin-dashboard.png) | ![Grades](docs/screenshots/grade-encoding.png) |
+
 ---
 
 ## Tech notes
