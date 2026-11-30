@@ -1,0 +1,16 @@
+# Real credentials - NEVER commit
+config/config.php
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Logs and local dumps
+*.log
+error_log
+*.bak
+backup*.sql
